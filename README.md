@@ -1,7 +1,10 @@
 # BTC Ledger Keeper
 
+![make.fun badge](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)
 ![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/muse431/btc-ledger-keeper/rank.svg)
 ![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/muse431/btc-ledger-keeper/reward.svg)
+
+Entry for the [BTC Ledger bounty on make.fun](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4).
 
 A streaming trading bot for the make.fun **BTC Ledger** bounty: it trades ETH, SOL and RAY against BTC on 15-minute candles and is scored on final BTC × (1 − worst drawdown), so it is built to keep the drawdown small first and grow the stack second.
 
